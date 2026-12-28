@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Willowick Labs — Thoughtful, Privacy-First Apps</title>
+  <meta name="description" content="Willowick Labs builds calm, practical, privacy-first mobile utilities for families and everyday life." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --pill-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 22px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--surface-border);
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 0.95rem;
+    }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--text); text-decoration: none; }
+    .hero {
+      padding: 56px 0 44px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 2.85rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+    }
+    .hero p {
+      max-width: 620px;
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .section-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 16px 0 16px;
+    }
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      background: #0f172a;
+      border: 1px solid var(--surface-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .app-title {
+      margin: 0;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+    .app-sub {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin: 4px 0;
+    }
+    .feature-item {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+    .feature-item strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 4px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+    }
+    .btn-primary:hover { background: #7dd3fc; text-decoration: none; }
+    .btn-outline {
+      border: 1px solid var(--surface-border);
+      color: var(--text);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.05); text-decoration: none; }
+    .contact-box {
+      margin-top: 40px;
+      padding: 24px 28px;
+      border-radius: 18px;
+      border: 1px solid var(--surface-border);
+      background: rgba(30, 41, 59, 0.5);
+    }
+    .contact-box h2 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+    }
+    .contact-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 52px;
+      padding-top: 24px;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Willowick Labs</div>
+      <nav>
+        <a href="#apps">Apps</a>
+        <a href="/safevolume/privacy/">Privacy</a>
+        <a href="#contact">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="pill">Independent App Studio</span>
+      <h1>Calm, practical tools built for real families.</h1>
+      <p>Willowick Labs builds focused mobile utilities that solve everyday problems without accounts, ads, or invasive data tracking.</p>
+    </section>
+
+    <div id="apps" class="section-label">Featured App</div>
+    <article class="app-card">
+      <div class="app-header">
+        <div class="app-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L4 5.5V11C4 16.25 7.4 21.15 12 22.5C16.6 21.15 20 16.25 20 11V5.5L12 2Z" stroke="#38BDF8" stroke-width="1.8" fill="#0F172A"/>
+            <path d="M14.5 15.5H9.5C9 15.5 8.5 15.1 8.5 14.5V11.8C8.5 11.2 9 10.8 9.5 10.8V9.8C9.5 8.4 10.6 7.3 12 7.3C13.4 7.3 14.5 8.4 14.5 9.8V10.8C15 10.8 15.5 11.2 15.5 11.8V14.5C15.5 15.1 15 15.5 14.5 15.5ZM13.2 10.8V9.8C13.2 9.1 12.7 8.6 12 8.6C11.3 8.6 10.8 9.1 10.8 9.8V10.8H13.2Z" fill="#E2E8F0"/>
+          </svg>
+        </div>
+        <div>
+          <h2 class="app-title">SafeVolume</h2>
+          <p class="app-sub">Child-Proof Speaker &amp; Headphone Volume Limiter for Android</p>
+        </div>
+      </div>
+
+      <p style="margin:0; color:#cbd5e1;">
+        Most built-in tablet volume limiters only cap headphones. SafeVolume lets parents lock separate maximum volume limits for both built-in speakers and wired or Bluetooth headphones—protected behind a 4-digit Parent PIN.
+      </p>
+
+      <div class="features">
+        <div class="feature-item">
+          <strong>Speakers &amp; Headphones</strong>
+          Automatically switches caps the moment wired, USB-C, or Bluetooth audio connects.
+        </div>
+        <div class="feature-item">
+          <strong>Physical Button Lock</strong>
+          Stops side Volume Up button holds cleanly at your chosen limit with no stuck sliders.
+        </div>
+        <div class="feature-item">
+          <strong>Quiet Time &amp; Schedules</strong>
+          Automatic overnight bedtime caps, Quick Settings tile, and temporary car-ride boosts.
+        </div>
+        <div class="feature-item">
+          <strong>100% Offline Privacy</strong>
+          Zero internet permission, zero ads, and zero personal data ever leaves the device.
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="/safevolume/">App Overview &amp; FAQ</a>
+        <a class="btn btn-outline" href="/safevolume/privacy/">SafeVolume Privacy Policy</a>
+      </div>
+    </article>
+
+    <section id="contact" class="contact-box">
+      <h2>Support &amp; Contact</h2>
+      <p>Need help with an app or have a feature suggestion? Email us anytime at <a href="mailto:support@willowicklabs.com">support@willowicklabs.com</a>.</p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Willowick Labs. All rights reserved.</span>
+      <span><a href="/safevolume/privacy/">SafeVolume Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
