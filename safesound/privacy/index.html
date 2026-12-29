@@ -100,9 +100,10 @@
       </ul>
       <p>Safe Sound never uses the Accessibility Service to read, log, store, or share content from other apps, messages, passwords, or web pages, and no Accessibility data ever leaves the device.</p>
 
-      <h2>4. Device Administrator &amp; Biometric Permissions</h2>
+      <h2>4. Device Administrator, Bluetooth &amp; Biometric Permissions</h2>
       <ul>
-        <li><strong>Device Administrator (Optional):</strong> Used solely to prevent a child from uninstalling Safe Sound from the home screen while protection is enabled. Safe Sound requests zero device-wipe, password-policy, or remote-management capabilities. Parents can disable this lock at any time inside Safe Sound's Parent Controls.</li>
+        <li><strong>Device Administrator (Optional):</strong> Used solely to prevent a child from uninstalling Safe Sound from the home screen while protection is enabled. Safe Sound requests zero device-wipe, password-policy, or remote-management capabilities. Parents can disable this lock at any time inside Safe Sound's Settings.</li>
+        <li><strong>Nearby Devices / Bluetooth (Optional):</strong> Used solely when a parent taps <em>Import Paired Bluetooth</em> so Safe Sound can read the names of headphones and speakers already paired in Android Settings and let you assign an individual volume limit to each device. Declared with <code>neverForLocation</code>; Safe Sound never derives physical location or scans for nearby strangers' devices.</li>
         <li><strong>Biometric Unlock (Optional):</strong> If enabled by the parent, Safe Sound invokes Android's system <code>BiometricPrompt</code> so a parent can unlock Safe Sound using a fingerprint or face credential already enrolled on the device. Safe Sound never receives or accesses raw biometric data.</li>
       </ul>
 
