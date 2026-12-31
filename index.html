@@ -121,6 +121,12 @@
       box-shadow: 0 4px 12px rgba(2, 6, 23, 0.25);
       overflow: hidden;
     }
+    .app-icon-dewdrop {
+      background: linear-gradient(135deg, #7B6AB0 0%, #342759 100%);
+      border: 1px solid rgba(196, 181, 253, 0.42);
+      box-shadow: 0 4px 12px rgba(2, 6, 23, 0.28);
+      overflow: hidden;
+    }
     .app-title {
       margin: 0;
       font-size: 1.4rem;
@@ -210,6 +216,7 @@
         <a href="#apps">Apps</a>
         <a href="/safesound/">Safe Sound</a>
         <a href="/calculo/">Calculo</a>
+        <a href="/dewdropstudio/">Dewdrop Studio</a>
         <a href="#contact">Support</a>
       </nav>
     </header>
@@ -333,6 +340,63 @@
       </div>
     </article>
 
+    <article class="app-card">
+      <div class="app-header">
+        <div class="app-icon app-icon-dewdrop" aria-hidden="true">
+          <svg width="60" height="60" viewBox="12 12 84 84" fill="none">
+            <defs>
+              <linearGradient id="dd1_bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#7B6AB0"/>
+                <stop offset="100%" stop-color="#342759"/>
+              </linearGradient>
+              <linearGradient id="dd2_drop" x1="0.2" y1="0" x2="0.85" y2="1">
+                <stop offset="0%" stop-color="#FF9ED2"/>
+                <stop offset="52%" stop-color="#B983F8"/>
+                <stop offset="100%" stop-color="#5B8DEF"/>
+              </linearGradient>
+            </defs>
+            <rect width="108" height="108" fill="url(#dd1_bg)"/>
+            <path d="M54 30.5C54 30.5 72 51 72 63C72 72.9 63.9 81 54 81C44.1 81 36 72.9 36 63C36 51 54 30.5 54 30.5Z" fill="#1D1438" opacity="0.55" transform="translate(0, 2.8)"/>
+            <path d="M54 29C54 29 71.8 49.5 71.8 61.5C71.8 71.3 63.8 79.2 54 79.2C44.2 79.2 36.2 71.3 36.2 61.5C36.2 49.5 54 29 54 29Z" fill="url(#dd2_drop)"/>
+            <path d="M39.5 64C42.5 70.5 48.5 74.8 55.5 74.8C61.8 74.8 66.8 71.2 69.0 66.0C66.8 72.2 60.9 76.5 54 76.5C45.8 76.5 39.5 70.8 39.5 64Z" fill="#9ED0FF" opacity="0.82"/>
+            <path d="M44.2 58.5C44.2 51.8 49.2 43.2 52.2 39.0" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h2 class="app-title">Dewdrop Studio</h2>
+          <p class="app-sub">Custom Home Launcher, Halo &amp; Live Design Studios for Android</p>
+        </div>
+      </div>
+
+      <p style="margin:0; color:#cbd5e1;">
+        A calm, glass-crafted Android home screen launcher paired with six dedicated creative studios—letting you design live wallpapers, custom widgets, icon packs, reusable Dewdrop components, floating Dewies, and an interactive Halo right on your phone.
+      </p>
+
+      <div class="features">
+        <div class="feature-item">
+          <strong>Adaptive Spaces &amp; Home Launcher</strong>
+          Organize separate Main, Work, and Weekend setups that switch manually or automatically by time, Wi-Fi, Bluetooth, or place.
+        </div>
+        <div class="feature-item">
+          <strong>Wallpaper, Widget &amp; Icon Studios</strong>
+          Layer shapes, typography, effects, and live formulas like <code>{time}</code>, <code>{weather.temperature}</code>, and <code>{battery.level}</code> directly on device.
+        </div>
+        <div class="feature-item">
+          <strong>Dewies, Halo &amp; Reusable Dewdrops</strong>
+          Build once in Dewdrops to reuse everywhere, and surface live media, timers, and calls through customizable Halo pills and Dewies.
+        </div>
+        <div class="feature-item">
+          <strong>Private by Design — Zero Trackers</strong>
+          No accounts, no ads, and no analytics SDKs. Layouts live locally on your phone, with network access used only for live feeds you enable.
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="/dewdropstudio/">App Overview &amp; FAQ</a>
+        <a class="btn btn-outline" href="/dewdropstudio/privacy/">Dewdrop Studio Privacy Policy</a>
+      </div>
+    </article>
+
     <section id="contact" class="contact-box">
       <h2>Support &amp; Contact</h2>
       <p>Need help with an app or have a feature suggestion? Email us anytime at <a href="mailto:support@willowicklabs.com">support@willowicklabs.com</a>.</p>
@@ -340,7 +404,7 @@
 
     <footer>
       <span>&copy; 2026 Willowick Labs. All rights reserved.</span>
-      <span><a href="/safesound/privacy/">Safe Sound Privacy</a> &bull; <a href="/calculo/privacy/">Calculo Privacy</a></span>
+      <span><a href="/safesound/privacy/">Safe Sound Privacy</a> &bull; <a href="/calculo/privacy/">Calculo Privacy</a> &bull; <a href="/dewdropstudio/privacy/">Dewdrop Studio Privacy</a></span>
     </footer>
   </div>
 </body>

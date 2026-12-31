@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dewdrop Studio Privacy Policy | Willowick Labs</title>
+  <meta name="description" content="Privacy Policy for the Dewdrop Studio Android app by Willowick Labs." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #334155;
+      --subtle: #64748b;
+      --accent: #5B4B9E;
+      --callout-bg: #f3effb;
+      --callout-text: #3b2d6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-top: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .effective { color: var(--subtle); font-size: 0.92rem; margin: 0 0 22px; }
+    .summary-box {
+      background: var(--callout-bg);
+      color: var(--callout-text);
+      padding: 16px 18px;
+      border-radius: 14px;
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+    }
+    h2 { font-size: 1.18rem; margin: 26px 0 8px; }
+    p, li { color: var(--muted); font-size: 0.98rem; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li + li { margin-top: 6px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: #334155;
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--subtle);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-nav">
+      <a href="/">&larr; Willowick Labs</a>
+      <a href="/dewdropstudio/">Dewdrop Studio Overview</a>
+    </div>
+
+    <article>
+      <h1>Dewdrop Studio Privacy Policy</h1>
+      <p class="effective">Effective Date: December 31, 2026 &bull; Developer: Willowick Labs</p>
+
+      <div class="summary-box">
+        <strong>Short Summary:</strong> Dewdrop Studio (package ID <code>com.willowicklabs.dewdropstudio</code>) is built to run locally on your device. Willowick Labs operates no data-collection servers, requires no user account, embeds zero advertising or analytics SDKs, and never collects, sells, or shares your personal or device data.
+      </div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Willowick Labs does not collect, receive, store, or sell personal information, usage telemetry, crash analytics, installed-app inventories, contacts, calendar entries, notifications, or location history from Dewdrop Studio (<code>com.willowicklabs.dewdropstudio</code>). The app contains no third-party advertising networks, tracking pixels, or analytics libraries.</p>
+
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>To operate your home screen and creative studios, Dewdrop Studio stores your data exclusively in Android's private on-device app storage:</p>
+      <ul>
+        <li>Your home screen Spaces, grid placements, folders, dock layouts, hidden or private app lists, and Smart Space automation rules.</li>
+        <li>Designs and projects you create in Wallpaper Studio, Widget Studio, Icon Studio, Dewdrops, and Dewies (including custom images and font files you import).</li>
+        <li>Cached values for any live formula sources you enable (such as recent weather forecasts or feed headlines) so widgets and wallpapers render smoothly offline.</li>
+        <li>Optional personal API keys, server URLs, or local automation tokens you enter in Studio Integrations (stored in device-only <code>no_backup</code> storage so secrets are excluded from cloud auto-backups).</li>
+      </ul>
+      <p>All locally stored data remains under your control on your device and is removed by Android if you clear app storage or uninstall Dewdrop Studio.</p>
+
+      <h2>3. User-Configured Network Connections</h2>
+      <p>Dewdrop Studio requests <code>android.permission.INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely to fetch live data when you use or configure live formulas and integrations—such as weather forecasts (for example, Open-Meteo, MET Norway, or a provider you configure with your own API key), RSS news feeds, web <code>.ics</code> calendar URLs, Todoist tasks, or your own Home Assistant server. Requests go directly from your device to the provider or URL you configured and never pass through Willowick Labs servers. You can restrict refreshes to Wi-Fi only or disable live sources at any time in Studio Settings.</p>
+
+      <h2>4. Accessibility Service Disclosure</h2>
+      <p>If you choose to enable Dewdrop Studio's optional <strong>Gesture &amp; Overlay Access</strong> (<code>DewdropGestureAccessibilityService</code>), Dewdrop Studio uses Android's <code>AccessibilityService</code> API strictly for two user-requested functions:</p>
+      <ul>
+        <li><strong>Home Screen Gestures:</strong> Performing standard Android global actions (such as expanding the Notification Shade, opening Quick Settings, showing Recent Apps, or locking the screen) when you trigger a gesture you configured.</li>
+        <li><strong>Halo &amp; Dewie Overlay Display:</strong> Displaying your enabled Halo pill or floating Dewie shortcuts cleanly on screen without requiring a fallback background-service notification.</li>
+      </ul>
+      <p>Dewdrop Studio's Accessibility configuration explicitly sets <code>canRetrieveWindowContent="false"</code>. Dewdrop Studio never reads, captures, logs, stores, or transmits screen text, passwords, messages, or window content from any app.</p>
+
+      <h2>5. Launcher, Notification &amp; Overlay Permissions</h2>
+      <ul>
+        <li><strong>Installed Apps (<code>QUERY_ALL_PACKAGES</code> &amp; <code>REQUEST_DELETE_PACKAGES</code>):</strong> Required as an Android home screen launcher so Dewdrop Studio can display, search, categorize, theme icons for, and launch the apps installed on your device, and open Android's standard system uninstall confirmation dialog when you choose to uninstall an app. Your list of installed apps never leaves your device.</li>
+        <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>, Optional):</strong> When enabled by you, used locally on-device to display unread notification badges, active media playback metadata and controls, and live call, timer, or message pills on your Halo and Dewies. Notification data is processed locally in memory and is never sent off your device.</li>
+        <li><strong>Display Over Other Apps &amp; Foreground Service (<code>SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, Optional):</strong> Used only if you configure your Halo or Dewies to appear <em>Everywhere</em> over other apps while Accessibility Gesture Access is turned off.</li>
+      </ul>
+
+      <h2>6. Optional Runtime &amp; Device Permissions</h2>
+      <p>Dewdrop Studio requests optional Android runtime permissions only when you turn on a feature that needs them:</p>
+      <ul>
+        <li><strong>Location (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>, Optional):</strong> Used to fetch local weather for your current area (rounded coordinates sent directly to your selected weather provider) or to evaluate saved-place Smart Space rules locally on your device. You may enter a manual city or coordinates instead of granting location access.</li>
+        <li><strong>Calendar (<code>READ_CALENDAR</code>) &amp; Contacts (<code>READ_CONTACTS</code>, Optional):</strong> Used locally on-device to display upcoming events from device calendars in widgets, wallpapers, or Halo, and to search contacts or place contact shortcuts on your home screen.</li>
+        <li><strong>Bluetooth &amp; Wi-Fi State (<code>BLUETOOTH_CONNECT</code>, <code>ACCESS_WIFI_STATE</code>, Optional):</strong> Used locally on-device to trigger Smart Space rules when connecting to specific Wi-Fi networks or paired Bluetooth devices and to show audio connection pills on Halo.</li>
+        <li><strong>Phone Call Controls (<code>ANSWER_PHONE_CALLS</code>, Optional):</strong> Used solely when you tap Answer or End on an active call pill in Halo or Dewies.</li>
+        <li><strong>Biometric / Device Credential Unlock (Optional):</strong> Invokes Android's system <code>BiometricPrompt</code> so you can unlock your hidden Private Apps space using the fingerprint, face, or PIN/pattern already enrolled on your phone. Dewdrop Studio never accesses raw biometric data.</li>
+      </ul>
+
+      <h2>7. Backups</h2>
+      <p>You can export and restore complete <code>.ddb</code> backup files manually—or schedule automatic backups—to local storage or any folder you select via Android's Storage Access Framework (including your own cloud drive folder if you choose one). Android's system Auto Backup may also back up non-secret app preferences according to your device's Google backup settings; personal integration API keys and tokens are stored in device-only excluded storage so they are not included in automatic system backups.</p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>Dewdrop Studio is a general-audience personalization and launcher utility. Willowick Labs does not knowingly collect personal information from anyone, including children under the age of 13.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>If a future update to Dewdrop Studio changes how data or permissions are handled, we will update this Privacy Policy and revise the effective date above prior to release.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or Dewdrop Studio, please contact Willowick Labs at:<br />
+      <a href="mailto:support@willowicklabs.com">support@willowicklabs.com</a></p>
+    </article>
+
+    <footer>
+      &copy; 2026 Willowick Labs &bull; <a href="/">willowicklabs.com</a>
+    </footer>
+  </div>
+</body>
+</html>
