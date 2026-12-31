@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olive Privacy Policy | Willowick Labs</title>
+  <meta name="description" content="Privacy Policy for the Olive: Cycle &amp; Fertility Android app (com.willowicklabs.olive) by Willowick Labs." />
+  <style>
+    :root {
+      --bg: #fcf8fa;
+      --surface: #ffffff;
+      --border: #e8d5dd;
+      --text: #2b1f24;
+      --muted: #524049;
+      --subtle: #78626c;
+      --accent: #8b4e64;
+      --callout-bg: #f8eef2;
+      --callout-text: #592d3e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-top: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .effective { color: var(--subtle); font-size: 0.92rem; margin: 0 0 22px; }
+    .summary-box {
+      background: var(--callout-bg);
+      color: var(--callout-text);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      border-radius: 14px;
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+    }
+    h2 { font-size: 1.18rem; margin: 26px 0 8px; }
+    p, li { color: var(--muted); font-size: 0.98rem; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--subtle);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-nav">
+      <a href="/">&larr; Willowick Labs</a>
+      <a href="/olive/">Olive Overview</a>
+    </div>
+
+    <article>
+      <h1>Olive Privacy Policy</h1>
+      <p class="effective">Effective Date: December 31, 2026 &bull; Developer: Willowick Labs</p>
+
+      <div class="summary-box">
+        <strong>Short Summary:</strong> Olive: Cycle &amp; Fertility (package ID <code>com.willowicklabs.olive</code>) operates 100% offline on your device. It requests zero internet permission, requires no account, contains no analytics or advertising SDKs, disables cloud Auto Backup, and never collects, transmits, sells, or shares your personal or reproductive health data.
+      </div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Willowick Labs does not collect, receive, transmit, sell, or store any personal information, period dates, fertility logs, basal body temperatures, symptoms, notes, usage analytics, or crash reports from Olive (<code>com.willowicklabs.olive</code>). Because Olive omits <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>, the app cannot connect to external servers or upload your diary.</p>
+
+      <h2>2. Encrypted Local Storage on Your Device</h2>
+      <p>All data you enter is stored exclusively on your phone inside Android's excluded <code>noBackupFilesDir</code> storage:</p>
+      <ul>
+        <li>Your logged period days, flow levels, moods, symptoms, LH test results, cervical fluid observations, basal body temperatures (BBT), discreet intimacy entries, and private notes.</li>
+        <li>Your app preferences (cycle length, period length, luteal phase, temperature unit, color palette, theme mode, and reminder settings).</li>
+        <li>If you enable the optional 4-digit PIN lock, only a salted PBKDF2-SHA256 hash of your PIN is stored locally—never the plaintext PIN.</li>
+      </ul>
+      <p>Olive encrypts its local vault file using AES-256-GCM with an Android Keystore key. Olive explicitly sets <code>android:allowBackup="false"</code> and excludes all files from Android cloud backup and device-to-device transfer rules. You can permanently erase all local data anytime inside <strong>Settings &rarr; Backup &amp; Data &rarr; Erase All Local Data</strong>, or by uninstalling Olive.</p>
+
+      <h2>3. User-Initiated Backups &amp; PDF Exports</h2>
+      <ul>
+        <li><strong>Encrypted <code>.olive</code> Backups:</strong> When you choose to export a backup, Olive encrypts your data using your chosen passphrase (PBKDF2-SHA256 with 120,000 iterations and AES-256-GCM) and writes it strictly to the destination you pick via Android's Storage Access Framework.</li>
+        <li><strong>OB-GYN Summary PDF:</strong> When you generate a 1-page PDF report, Olive renders it completely offline using Android's built-in <code>PdfDocument</code> engine. Saving or sharing the PDF happens only when you explicitly tap Save PDF or Share PDF.</li>
+      </ul>
+
+      <h2>4. Permissions &amp; Optional Features</h2>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Optional):</strong> Requested on Android 13+ only if you turn on local Period or Fertile Window reminders. Reminders are scheduled entirely on-device with <code>AlarmManager</code> and support discreet lock-screen wording (<code>"Olive &middot; Daily check-in"</code>).</li>
+        <li><strong>Boot Reschedule (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to restore your enabled local reminders after your phone restarts or Olive updates.</li>
+        <li><strong>Biometric Unlock (<code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>, Optional):</strong> Uses Android's system <code>BiometricPrompt</code> so you can unlock your PIN-protected diary with your device's enrolled fingerprint or face. Olive never accesses raw biometric data.</li>
+        <li><strong>Hide in Recents (<code>FLAG_SECURE</code>, Optional):</strong> When PIN lock or Hide in Recents is turned on, Android blanks app-switcher previews and blocks screenshots.</li>
+      </ul>
+      <p>Olive requests <strong>no</strong> internet, location, camera, microphone, contacts, or broad storage permissions.</p>
+
+      <h2>5. Third-Party Services &amp; Advertising</h2>
+      <p>Olive contains zero advertisements, zero third-party analytics SDKs, zero tracking pixels, and zero remote crash-reporting services.</p>
+
+      <h2>6. Wellness Disclaimer</h2>
+      <p>Olive is a personal wellness diary only. It is not a medical device, does not provide medical advice or diagnoses, and must not be used for contraception.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Olive is intended for general audiences aged 13 and older. Willowick Labs does not knowingly collect personal information from anyone, including children under 13.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>If a future version of Olive changes how data or permissions are handled, we will update this Privacy Policy and revise the effective date above prior to release.</p>
+
+      <h2>9. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or Olive, contact Willowick Labs at:<br />
+      <a href="mailto:support@willowicklabs.com">support@willowicklabs.com</a></p>
+    </article>
+
+    <footer>
+      &copy; 2026 Willowick Labs &bull; <a href="/">willowicklabs.com</a>
+    </footer>
+  </div>
+</body>
+</html>
