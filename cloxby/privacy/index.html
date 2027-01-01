@@ -75,38 +75,40 @@
 
     <article>
       <h1>Cloxby Privacy Policy</h1>
-      <p class="effective">Effective Date: December 31, 2026 &bull; Developer: Willowick Labs</p>
+      <p class="effective">Effective Date: January 1, 2027 &bull; Developer: Willowick Labs</p>
 
       <div class="summary-box">
-        <strong>Short Summary:</strong> Cloxby operates 100% offline on your device. It does not request Android&rsquo;s internet permission, does not require an account, contains no third-party analytics, crash-reporting, or advertising SDKs, and never collects, transmits, sells, or shares any personal or device data.
+        <strong>Short Summary:</strong> Cloxby does not require an account, contains no third-party analytics, crash-reporting, or advertising SDKs, and stores all your alarms, timers, stopwatches, and preferences locally on your device. Internet access is used solely on demand when you search for World Clock cities or US ZIP codes, and optional approximate location is used only to detect your Home or Current Location city on demand.
       </div>
 
       <h2>1. Information We Do Not Collect</h2>
-      <p>Cloxby (package ID <code>com.willowicklabs.cloxby</code>) does not collect, transmit, or store any personal information on external servers. Because Cloxby does not request the <code>android.permission.INTERNET</code> permission, the app cannot connect to the internet or transmit data off your device. The &ldquo;Ask Cloxby&rdquo; quick-command bar parses commands entirely on your device using local rules&mdash;no prompts or inputs are sent to any server or cloud AI.</p>
+      <p>Cloxby (package ID <code>com.willowicklabs.cloxby</code>) does not operate user accounts, does not collect personal profiles, and does not sell or share personal data with advertisers or data brokers. All alarms, timers, stopwatches, and &ldquo;Ask Cloxby&rdquo; commands are processed and saved strictly on your device. Core alarms, timers, stopwatches, and settings work fully even without internet access.</p>
 
       <h2>2. Information Stored Locally on Your Device</h2>
       <p>To keep your clocks, schedules, and logs available between sessions and after device restarts, Cloxby stores the following data exclusively as local JSON inside Android&rsquo;s private app storage:</p>
       <ul>
-        <li>Your alarms, alarm groups, repeat schedules, pause states, labels, sound selections, fade-in settings, and default preferences (theme, 12/24-hour format, snooze length, volume button behavior, and nightstand dimmer level).</li>
+        <li>Your alarms, alarm groups, repeat schedules, pause states, labels, sound selections, fade-in settings, and default preferences (theme, snooze length, volume button behavior, first day of the week, nightstand look, and dimmer level).</li>
         <li>Your countdown timers, chained timer routines, active stopwatches, lap timestamps, saved stopwatch result logs, and optional notes.</li>
-        <li>Your selected World Clock cities from Cloxby&rsquo;s built-in offline city directory.</li>
+        <li>Your selected World Clock Home city, optional Current Location city, saved cities, and custom sort order.</li>
         <li>Local content URIs for any custom alarm audio files you explicitly choose through Android&rsquo;s file picker.</li>
       </ul>
       <p>All locally stored data remains strictly on your device and is permanently removed if you uninstall Cloxby or clear its app storage. If you choose to keep Android&rsquo;s built-in device backup enabled, Android manages those private app files according to your own Google/device backup settings.</p>
 
       <h2>3. Permissions &amp; Why They Are Used</h2>
       <ul>
-        <li><strong>Exact Alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> Required to trigger alarms and optional pre-alarm gentle nudges at the exact time you schedule.</li>
-        <li><strong>Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>) &amp; Wake Lock (<code>WAKE_LOCK</code>):</strong> Used to display the ringing alarm screen over the lock screen and keep the device awake briefly while an alarm fires so you can snooze or dismiss it.</li>
-        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to show active alarm, pre-alarm nudge, countdown timer, and running stopwatch notifications.</li>
+        <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Required to trigger alarms and optional upcoming-alarm notifications at the exact time you schedule.</li>
+        <li><strong>Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>) &amp; Wake Lock (<code>WAKE_LOCK</code>):</strong> Used to display the ringing alarm screen over the lock screen when the screen is off or locked, and keep the device awake briefly while an alarm fires so you can snooze, reschedule, or dismiss it.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to show active alarm, upcoming alarm, countdown timer, and running stopwatch notifications.</li>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly on demand when you type a city name or US ZIP code inside World Clock&rsquo;s Add City search (via Open-Meteo geocoding and Zippopotam.us ZIP lookup). Only the search query you enter is sent; no account ID, alarm data, or device identifier is transmitted. If you are offline, search falls back to Cloxby&rsquo;s built-in city directory.</li>
+        <li><strong>Approximate Location (<code>ACCESS_COARSE_LOCATION</code>, Optional):</strong> Used only if you enable it to detect your Home or Current Location city for World Clock. Your coordinates are resolved locally on-device using Android&rsquo;s Geocoder (falling back to the nearest built-in city) and are never sent to Willowick Labs servers or stored for tracking.</li>
         <li><strong>Foreground Services (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used solely to play ringing alarm audio reliably and maintain user-initiated live timer or multi-stopwatch tracking notifications.</li>
         <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used to reschedule your active alarms after your device restarts or updates.</li>
-        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for alarm vibration patterns when enabled on your alarm settings.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for alarm vibration patterns when enabled in Settings.</li>
         <li><strong>Optional Local File Access (Storage Access Framework):</strong> Cloxby does not request broad storage permissions. When you choose to import a custom alarm sound, export/import a JSON backup, or export stopwatch laps as CSV, Android&rsquo;s system file picker grants temporary or persisted access strictly to the specific file you select.</li>
       </ul>
 
       <h2>4. Third-Party Services &amp; Sharing</h2>
-      <p>Cloxby contains no advertising frameworks, analytics libraries, social media SDKs, or external APIs. If you tap &ldquo;Share&rdquo; on a saved stopwatch session, Android opens your device&rsquo;s standard share sheet with the text summary so you decide where (or whether) to send it.</p>
+      <p>Cloxby contains no advertising frameworks, analytics libraries, or social media SDKs. When you actively search for a city or US ZIP code in World Clock, Cloxby queries the public Open-Meteo Geocoding API (<code>geocoding-api.open-meteo.com</code>) and/or Zippopotam.us (<code>api.zippopotam.us</code>) solely to return matching city names, coordinates, and time zones. If you tap &ldquo;Share&rdquo; on a saved stopwatch session, Android opens your device&rsquo;s standard share sheet with the text summary so you decide where (or whether) to send it.</p>
 
       <h2>5. Children&rsquo;s Privacy</h2>
       <p>Cloxby does not collect personal information from anyone, including children under the age of 13.</p>

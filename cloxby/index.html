@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cloxby — Support &amp; Overview | Willowick Labs</title>
-  <meta name="description" content="Cloxby by Willowick Labs — calm, 100% offline clock, alarm, chained timer, multi-stopwatch &amp; world clock assistant for Android with zero internet permission." />
+  <meta name="description" content="Cloxby by Willowick Labs — calm clock, alarm, chained timer, multi-stopwatch &amp; world clock assistant for Android with no ads, accounts, or tracking." />
   <style>
     :root {
       --bg: #eff4f0;
@@ -113,19 +113,19 @@
         </div>
       </div>
 
-      <p>Cloxby is a refined, 100% offline clock and alarm assistant built for Android—combining thoughtful scheduling, real looping alarm soundscapes, collapsible alarm groups, simultaneous stopwatches, chained timers, world time scrubbing, and an OLED nightstand clock without ads, accounts, or clutter.</p>
+      <p>Cloxby is a refined clock and alarm assistant built for Android—combining thoughtful scheduling, real looping alarm soundscapes, collapsible alarm groups, simultaneous stopwatches, chained timers, a World Clock Time Zone Explorer, and an OLED nightstand Screen Saver without ads, accounts, or clutter.</p>
 
       <ul>
-        <li><strong>Two-Step Curved Solar-Arc Time Picker:</strong> Glide cleanly along a dedicated Hour arc first, then auto-advance to a separate Minutes arc—never juggling both rings at once.</li>
+        <li><strong>Curved Solar-Arc Time Picker:</strong> Glide cleanly along a dedicated Hour arc first, then auto-advance to a separate Minutes arc—never juggling both rings at once.</li>
         <li><strong>30 Seamless Looping Alarm Tracks + Custom Audio:</strong> Built-in mastered 8&ndash;10 second looping <code>.ogg</code> tracks across Gentle &amp; Melodic, Bells &amp; Chimes, Nature &amp; Dawn, Classic &amp; Crisp, and Heavy Sleeper categories, plus Android system alarms and local audio file import via the system file picker.</li>
         <li><strong>Collapsible Groups &amp; 9 Repeat Schedules:</strong> Organize alarms into groups you can collapse, pause all at once, or schedule an automatic resume date. Supports Once, Daily, Every N Days, Weekly, Biweekly (Week A/B), Every N Weeks, Monthly Date, Monthly Nth Weekday, and Yearly repeats.</li>
-        <li><strong>Offline &ldquo;Ask Cloxby&rdquo; Quick Bar:</strong> Type natural phrases like <em>&ldquo;alarm 6:30 weekdays&rdquo;</em>, <em>&ldquo;pause Work&rdquo;</em>, or <em>&ldquo;timer 10m&rdquo;</em> directly on device—no cloud AI required.</li>
-        <li><strong>Chained Timers &amp; Multi-Stopwatch:</strong> Run single or multi-stage interval routines (Pour-Over, HIIT, Pomodoro, or custom chains), run multiple named stopwatches simultaneously, log fastest/slowest laps, save sessions with notes, and export CSV summaries.</li>
-        <li><strong>World Clock, OLED Nightstand &amp; Widgets:</strong> Compare 32 cities offline with a 24-hour solar-arc meeting scrubber, rest easy with a true-black anti-burn-in Nightstand dimmer, and control alarms from Home Screen widgets or the Quick Settings tile.</li>
+        <li><strong>Smart Lock-Screen &amp; Popup Ringing Controls:</strong> Full-screen ringing takeover when the screen is off or locked, plus a compact themed floating popup when unlocked—with Dismiss, Snooze, and Reschedule.</li>
+        <li><strong>Chained Timers &amp; Multi-Stopwatch:</strong> Run single or multi-stage interval routines (Pour-Over, HIIT, Soft Egg, Focus, or custom chains), run multiple named stopwatches simultaneously, log fastest/slowest laps, save sessions with notes, and export CSV summaries.</li>
+        <li><strong>World Clock, Time Zone Explorer &amp; Nightstand:</strong> Explore times from <code>-24h</code> to <code>+24h</code>, search cities or US ZIP codes on demand (with built-in city fallback), set Home &amp; Current Location cards, and use the true-black Nightstand or native Android Screen Saver.</li>
       </ul>
 
       <div class="callout">
-        <strong>100% Offline by Design:</strong> Cloxby requests zero internet permission (<code>android.permission.INTERNET</code> is intentionally omitted). All alarms, groups, timers, stopwatches, saved results, and backups stay strictly on your device.
+        <strong>Private &amp; Local by Default:</strong> No accounts, no ads, and no tracking SDKs. All alarms, groups, timers, stopwatches, saved results, and backups stay on your device. Internet access is used only when you actively search cities or ZIP codes in World Clock, and core alarms, timers, and stopwatches work even without internet access.
       </div>
     </div>
 
@@ -133,10 +133,10 @@
       <h2>Frequently Asked Questions</h2>
 
       <p><strong>Why does Cloxby ask for &ldquo;Alarms &amp; Reminders&rdquo; permission?</strong><br />
-      Android requires <code>SCHEDULE_EXACT_ALARM</code> so Cloxby can ring alarms at the exact minute you choose, even when your phone is asleep or in Doze mode.</p>
+      Android requires <code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code> so Cloxby can ring alarms at the exact minute you choose, even when your phone is asleep or in Doze mode.</p>
 
       <p><strong>How do custom alarm sounds work?</strong><br />
-      Cloxby includes 30 seamless looping offline tracks that play on Android&rsquo;s dedicated alarm audio stream (<code>USAGE_ALARM</code>), plus your phone&rsquo;s system alarm ringtones. If you pick a custom audio file from your device, Cloxby uses Android&rsquo;s standard file picker (Storage Access Framework) and stores only a local reference to that file.</p>
+      Cloxby includes 30 seamless looping built-in tracks that play on Android&rsquo;s dedicated alarm audio stream (<code>USAGE_ALARM</code>), plus your phone&rsquo;s system alarm ringtones. If you pick a custom audio file from your device, Cloxby uses Android&rsquo;s standard file picker (Storage Access Framework) and stores only a local reference to that file.</p>
 
       <p><strong>Can I back up my alarms and stopwatch logs?</strong><br />
       Yes. Open <strong>Settings &rarr; Backup &amp; Export</strong> to save or restore a local JSON backup, or export saved stopwatch laps as CSV using Android&rsquo;s file picker.</p>
